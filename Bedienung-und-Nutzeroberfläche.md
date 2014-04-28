@@ -11,6 +11,7 @@ Die Liste ist nach der Wahrscheinlichkeit sortiert, mit welcher der Film mit der
 Mit einem Klick auf *Confirm* kann der jeweilige Film bestätigt und die Information in der Datenbank abgelegt werden.
 Sollte der korrekte Film nicht in der Liste enthalten sein, kann dieser manuell durch Angabe der IMDb ID des Films mit dem *Add Movie* Button hinzugefügt werden.
 
+![Import von Filmen in die Movie Library](https://cloud.githubusercontent.com/assets/6517259/2819393/04bb5b9c-ceee-11e3-872a-1e3e6be61b55.png)
 
 ##Suchen von Filmen 
 
@@ -30,6 +31,8 @@ Nach Eingabe der Anfrage kann diese mit dem *Search Movies* Button ausgewertet w
 Wurde keine Anfrage eingegeben wird der gesamte Inhalt der Movie Library angezeigt.
 Bei der Ansicht im *Search Movie Files Tab* können Filme mit einer individuellen Bewertung versehen und aus der Movie Library entfernt werden.
 
+![Suche von Filmen im Search Movie Files Tab](https://cloud.githubusercontent.com/assets/6517259/2819401/19ded99a-ceee-11e3-9476-a241288fd863.png)
+
 
 Zusätzlich zum Durchsuchen der Datenbank kann der Inhalt der Movie Library übersichtlich im Browser angezeigt werden.
 Dafür steht der Button *Browser View* zur Verfügung.
@@ -45,3 +48,5 @@ Die Filtermöglichkeiten umfassen:
 - Erscheinungsjahr
 
 Weiterhin lassen sich die Filme neben der Standartansicht durch Vorschaubilder noch in einer Zeitleiste oder tabellarisch anzeigen.
+
+![Darstellung des Movie Library Index im Browser](https://cloud.githubusercontent.com/assets/6517259/2819405/230f8b2c-ceee-11e3-90e8-376fc8150d9a.png)
