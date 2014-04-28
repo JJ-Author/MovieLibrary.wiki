@@ -1,5 +1,3 @@
-#Bedienung
-
 ##Hinzufügen von Filmen
 
 Um Filme zur Movie Library hinzuzufügen steht der *Import Movie Files Tab* zur Verfügung.
