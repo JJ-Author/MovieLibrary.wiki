@@ -32,6 +32,6 @@ Homepage: [code.google.com/p/google-gson](http://code.google.com/p/google-gson "
 ##Exhibit
 
 Exhibit ist ein Framework zur Veröffentlichung strukturierter Daten. Es erlaubt Sortierung, Filterung und Visualisierung der Daten.
-Movie Library benutzt es, um den Inhalt der Datenbank darzustellen und zu filtern.
+Movie Library benutzt es, um den Index der Datenbank darzustellen und zu filtern.
 
 Homepage: [simile-widgets.org/exhibit/](http://www.simile-widgets.org/exhibit/ "http://www.simile-widgets.org/exhibit/")
