@@ -22,9 +22,11 @@ Dazu liefert Freebase den deutschen Titel und [ofdb.de](http://www.ofdb.de/ "htt
 Die Wahrscheinlichkeiten, mit der ein gefundener Film zu der Datei passt, werden wie folgt berechnet.
 Abhängig von welcher Quelle ein Film geliefert wird, werden dem Film Punkte gutgeschrieben.
 Wird ein Film von mehreren Quellen geliefert, so bekommt er die Punkte aller Quellen.
-Die Punkte die eine Quelle an einen Film vergibt, werden mit der Formel berechnet: ![Rating](http://www.sciweavers.org/tex2img.php?eq=%20rating%28movie_i%29%3Dweight%5Ccdot%20postercheck%5Ccdot%5Cfrac%7Bscore_i%7D%7Bmax%28score%29%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
-Die Postercheck Variable prüft, ob für den Film ein Poster gefunden werden kann.
+Die Punkte die eine Quelle an einen Film vergibt, werden mit der Formel berechnet: ![Rating](http://www.sciweavers.org/tex2img.php?eq=%20rating%28movie_i%29%3Dweight%5Ccdot%20posterPenalty%5Ccdot%20levenshteinPenalty%5Ccdot%5Cfrac%7Bscore_i%7D%7Bmax%28score%29%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+Die posterPenalty Variable prüft, ob für den Film ein Poster gefunden werden kann.
 Wenn ja ist Postercheck=1, andernfalls ist Postercheck=2/3 was zu einer niedrigeren Wahrscheinlichkeit führt.
+Auf ähnliche Weise prüft levenshteinPenalty die Ähnlichkeit (Levenshtein Distanz) zu dem bereinigten Dateinamen.
+Bei geringer Ähnlichkeit führt demzufolge die levenshteinPenalty zu einer deutlich geringeren Wahrscheinlichkeit, wenn sich Dateiname und Titel sehr ähnlich sind wird die Wahrscheinlichkeit kaum beeinflusst.
 Das Gewicht und der Score sind dabei abhängig von den Quellen:
 
 |Quelle                                                                             |Weight|Score                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
