@@ -17,7 +17,7 @@ Sollte der korrekte Film nicht in der Liste enthalten sein, kann dieser manuell 
 
 Es gibt verschiedene Möglichkeiten um den Inhalt der Movie Library zu durchsuchen.
 Eine Möglichkeit ist es, im *Search Movie Files Tab* eine Anfrage an die zugrunde liegende Datenbank zu stelllen.
-Im Folgenden wird eine Übersicht über einige mögliche Anfragen gegeben:
+Im Folgenden wird eine Übersicht über einige mögliche Anfragen gegeben (die vollständige Auflistung der Anfragkonstrukte ist [hier](http://lucene.apache.org/core/4_6_0/queryparser/org/apache/lucene/queryparser/classic/package-summary.html#Overview) einzusehen).
 
 |Query                |Bedeutung                                                                                                                                                                                                                                                                                                                  |Beispiele                                                                                                                      |
 |:--------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------|
