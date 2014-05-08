@@ -47,6 +47,7 @@ Die Filtermöglichkeiten umfassen:
 - Dauer
 - Genre
 - Erscheinungsjahr
+- Freitextsuche
 
 Weiterhin lassen sich die Filme neben der Standartansicht durch Vorschaubilder noch in einer Zeitleiste oder tabellarisch anzeigen.
 
