@@ -2,7 +2,7 @@
 
 ##Allgemeines
 
-Wie der Name vermuten lässt, ist as Ziel des Projekts eine Filmdatenbank zu erstellen.
+Wie der Name vermuten lässt, ist es Ziel des Projekts eine lokale Filmdatenbank zu erstellen.
 Das Besondere dabei ist, dass die Movie Library hauptsächlich zur Verwaltung von lokalen Filmdateien gedacht ist.
 Zu den lokalen Filmdateien werden Semi-automatisch die entsprechenden Filmtitel bestimmt und zusammen mit weiteren Informationen in einer Datenbank abgelegt.
 Die Filmdatei selbst wird nicht in der Datenbank gespeichert.
