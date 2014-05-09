@@ -1,5 +1,5 @@
 ## Installation
-1. Dieses Repository lokal klonen
+1. Dieses Repository lokal klonen in einen Ordner, dessen absoluter Dateipfad keine Leerzeichen enthält
 2. Falls noch nicht vorhanden, Java Runtime Environment 7 oder höher installieren
 
 ## Start
