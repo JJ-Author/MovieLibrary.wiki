@@ -22,12 +22,12 @@ Dazu liefert Freebase den deutschen Titel und [ofdb.de](http://www.ofdb.de/ "htt
 Die Wahrscheinlichkeiten, mit der ein gefundener Film zu der Datei passt, werden wie folgt berechnet.
 Abhängig von welcher Quelle ein Film geliefert wird, werden dem Film Punkte gutgeschrieben.
 Wird ein Film von mehreren Quellen geliefert, so bekommt er die Punkte aller Quellen.
-Die Punkte die eine Quelle an einen Film vergibt, werden mit der Formel berechnet: ![Rating](http://www.sciweavers.org/tex2img.php?eq=%20rating%28movie_i%29%3Dweight%5Ccdot%20posterPenalty%5Ccdot%20levenshteinPenalty%5Ccdot%5Cfrac%7Bscore_i%7D%7Bmax%28score%29%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+Die Punkte die eine Quelle an einen Film vergibt, werden mit der Formel berechnet: ![Rating](https://cloud.githubusercontent.com/assets/6517259/2938121/eab72778-d8f0-11e3-85c8-3026ec1d5d61.png)
 Die posterPenalty Variable prüft, ob für den Film ein Poster gefunden werden kann.
 Wenn ja ist Postercheck=1, andernfalls ist Postercheck=2/3 was zu einer niedrigeren Wahrscheinlichkeit führt.
 Auf ähnliche Weise prüft levenshteinPenalty die Ähnlichkeit (Levenshtein Distanz) zu dem bereinigten Dateinamen.
 Bei geringer Ähnlichkeit führt demzufolge die levenshteinPenalty zu einer deutlich geringeren Wahrscheinlichkeit, wenn sich Dateiname und Titel sehr ähnlich sind wird die Wahrscheinlichkeit kaum beeinflusst.
-Die Levenshtein Ähnlichkeit zweier Zeichenketten *a, b*, wenn *a* die längere der beiden Zeichenketten ist, wird mit der Formel berechnet: ![levenshteinSimilarity](http://www.sciweavers.org/tex2img.php?eq=levenshteinSimilarity%28a%2Cb%29%3D%20%5Cfrac%7Blength%28a%29-levenshteinDistance%28a%2Cb%29%7D%7Blength%28a%29%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0) 
+Die Levenshtein Ähnlichkeit zweier Zeichenketten *a, b*, wenn *a* die längere der beiden Zeichenketten ist, wird mit der Formel berechnet: ![levenshteinSimilarity](https://cloud.githubusercontent.com/assets/6517259/2938119/ea95b61a-d8f0-11e3-9e90-4b77c5213809.png) 
 Das Gewicht und der Score sind dabei abhängig von den Quellen:
 
 |Quelle                                                                             |Weight|Score                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
@@ -36,7 +36,7 @@ Das Gewicht und der Score sind dabei abhängig von den Quellen:
 |[freebase.com](http://www.freebase.com "http://www.freebase.com")                  |2     |Der Score wird den Suchergebnissen von Freebase zugewiesen. Er setzt sich zusammen aus einer inhärenten Bewertung der Freebase Entität (Ein- und ausgehende Links auf Freebase und Wikipedia) und der Bewertung der Qualität des Text Matchings.
 |[google.com](http://www.google.de "http://www.google.de")                          |1     |Das erste Suchergebnis bekommt Score=2, alle anderen Score=1.
 
-Aus den Punktwerten der einzelnen Filme werden schließlich die Wahrscheinlichkeiten berechnet:![Probability](http://www.sciweavers.org/tex2img.php?eq=%20probability%28movie_i%29%3D%5Cfrac%7Brating%28movie_i%29%7D%7B%20%5Csum_%7Bj%3D1%7D%5En%20rating%28movie_j%29%20%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0). 
+Aus den Punktwerten der einzelnen Filme werden schließlich die Wahrscheinlichkeiten berechnet:![Probability](https://cloud.githubusercontent.com/assets/6517259/2938120/eab27aca-d8f0-11e3-9e7c-448b29853fbf.png). 
 
 
 ##Darstellung von Filmen
