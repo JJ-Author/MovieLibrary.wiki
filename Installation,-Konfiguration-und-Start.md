@@ -1,5 +1,5 @@
 ## Installation
-1. Dieses Repository lokal klonen in einen Ordner, dessen absoluter Dateipfad keine Leerzeichen enthält
+1. Dieses Repository lokal klonen in einen Ordner, dessen absoluter Dateipfad idealerweise keine Leer- oder Sonderzeichen enthält (dies könnte u.U. zu Problemen führen)
 2. Falls noch nicht vorhanden, Java Runtime Environment 7 oder höher installieren
 
 ## Start
@@ -7,6 +7,7 @@
 in den geklonten Ordner wechseln und Doppelklick auf `start.bat`
 ### unter Unix
 in den geklonten Ordner wechseln, `start.sh` ausführbar machen und ausführen
+Wenn mehrer JRE parallel installiert sind, sicherstellen, dass mit java die Version 7 oder höher verknüpft ist, ansonsten das Bash-Skript anpassen
 ## Konfiguration 
 in den oben genannten Start-Skripten befinden sich zwei Parameter zur Konfiguration von MovieLibrary
 * `--WorkingDirectory="...."` hiermit kann ein absoluter Pfad angegeben werden, in welchem der MovieIndex gespeichert werden soll, standardmäßig ist der Ordner, in dem sich die Start-Skripte befinden eingestellt
