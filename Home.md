@@ -1,6 +1,6 @@
-#Movie Library
+# Movie Library
 
-##Allgemeines
+## Allgemeines
 
 Wie der Name vermuten lässt, ist es Ziel des Projekts eine lokale Filmdatenbank zu erstellen.
 Das Besondere dabei ist, dass die Movie Library hauptsächlich zur Verwaltung von lokalen Filmdateien gedacht ist.
@@ -9,7 +9,7 @@ Die Filmdatei selbst wird nicht in der Datenbank gespeichert.
 Die Movie Library lässt sich über die Benutzeroberfläche nach Filmen durchsuchen.
 Alternativ lässt sich ihr Inhalt auch übersichtlich im Browser darstellen.
 
-##Übersicht
+## Übersicht
 
 Der erste Schritt ist der Import von lokalen Filmdateien in die Movie Library.
 Dazu stehen im *Import Movie Files Tab* zwei Buttons zur Verfügung.
