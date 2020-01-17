@@ -1,9 +1,9 @@
-#Struktur des Gesamtsystems
+# Struktur des Gesamtsystems
 
 Die Movie Library ist grundsätzlich in 2 Teilen realisiert: dem Import von Filmen und der Darstellung von Filmen.
 
 
-##Import von Filmen
+## Import von Filmen
 
 Der Import von Filmen ist üblicherweise die erste Aufgabe der Movie Library.
 Das Hinzufügen von lokalen Filmdateien im *Import Movie Files Tab* geschieht mit dem `FileBrowserSheet` des Apache Pivot Frameworks.
@@ -76,7 +76,7 @@ $$probability(movie_i) = \frac{rating(movie_i)}{\sum\limits_{j=1}^n rating(movie
 -->
 
 
-##Darstellung von Filmen
+## Darstellung von Filmen
 
 Die Suche der Filme im *Search Movie Files Tab* wird durch einen `MultifieldQueryParser` von Lucene realisiert.
 Das Ranking der Suchergebnisse bei einer Stichwortsuche geschieht hauptsächlich aus Basis der Übereinstimmung mit dem Filmtitel.
