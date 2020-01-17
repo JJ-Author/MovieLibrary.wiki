@@ -1,4 +1,4 @@
-##Hinzufügen von Filmen
+## Hinzufügen von Filmen
 
 Um Filme zur Movie Library hinzuzufügen steht der *Import Movie Files Tab* zur Verfügung.
 Der Button *Import Files* öffnet ein Fenster, in dem eine oder mehrere unterstützte Filmdateien für den Import gewählt werden können.
@@ -13,7 +13,7 @@ Sollte der korrekte Film nicht in der Liste enthalten sein, kann dieser manuell 
 
 ![Import von Filmen in die Movie Library](https://cloud.githubusercontent.com/assets/6517259/2819393/04bb5b9c-ceee-11e3-872a-1e3e6be61b55.png)
 
-##Suchen von Filmen 
+## Suchen von Filmen 
 
 Es gibt verschiedene Möglichkeiten um den Inhalt der Movie Library zu durchsuchen.
 Eine Möglichkeit ist es, im *Search Movie Files Tab* eine Anfrage an die zugrunde liegende Datenbank zu stelllen.
